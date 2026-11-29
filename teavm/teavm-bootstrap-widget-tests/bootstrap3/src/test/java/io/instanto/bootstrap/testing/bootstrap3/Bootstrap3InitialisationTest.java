@@ -9,10 +9,12 @@ import org.gwtbootstrap3.client.TeaVmBootstrap3EntryPoint;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.teavm.jso.dom.html.HTMLDocument;
+import org.teavm.junit.AsyncEnabled;
 import org.teavm.junit.EachTestCompiledSeparately;
 import org.teavm.junit.SkipJVM;
 import org.teavm.junit.TeaVMTestRunner;
 
+@AsyncEnabled
 @RunWith(TeaVMTestRunner.class)
 @SkipJVM
 @EachTestCompiledSeparately

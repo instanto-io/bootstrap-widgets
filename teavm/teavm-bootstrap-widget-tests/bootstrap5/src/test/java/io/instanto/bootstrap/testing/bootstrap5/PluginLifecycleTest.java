@@ -22,9 +22,11 @@ import org.junit.runner.RunWith;
 import org.teavm.jso.JSBody;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.dom.html.HTMLElement;
+import org.teavm.junit.AsyncEnabled;
 import org.teavm.junit.SkipJVM;
 import org.teavm.junit.TeaVMTestRunner;
 
+@AsyncEnabled
 @RunWith(TeaVMTestRunner.class)
 @SkipJVM
 public class PluginLifecycleTest {

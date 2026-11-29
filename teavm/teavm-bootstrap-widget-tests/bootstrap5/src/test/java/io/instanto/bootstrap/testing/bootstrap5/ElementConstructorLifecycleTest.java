@@ -7,9 +7,11 @@ import io.instanto.webapp.testkit.dom.Dom;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.teavm.junit.AsyncEnabled;
 import org.teavm.junit.SkipJVM;
 import org.teavm.junit.TeaVMTestRunner;
 
+@AsyncEnabled
 @RunWith(TeaVMTestRunner.class)
 @SkipJVM
 public class ElementConstructorLifecycleTest {

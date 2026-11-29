@@ -16,9 +16,11 @@ import io.instanto.bootstrap5.client.ui.theme.Themes;
 import io.instanto.webapp.testkit.dom.Dom;
 import org.junit.*;
 import org.junit.runner.RunWith;
+import org.teavm.junit.AsyncEnabled;
 import org.teavm.junit.SkipJVM;
 import org.teavm.junit.TeaVMTestRunner;
 
+@AsyncEnabled
 @RunWith(TeaVMTestRunner.class)
 @SkipJVM
 public class ConstructorLifecycleTest {

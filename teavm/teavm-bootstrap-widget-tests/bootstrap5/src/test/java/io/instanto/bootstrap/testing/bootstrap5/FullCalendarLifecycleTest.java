@@ -9,9 +9,11 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.teavm.jso.JSBody;
 import org.teavm.jso.dom.html.HTMLElement;
+import org.teavm.junit.AsyncEnabled;
 import org.teavm.junit.SkipJVM;
 import org.teavm.junit.TeaVMTestRunner;
 
+@AsyncEnabled
 @RunWith(TeaVMTestRunner.class)
 @SkipJVM
 public class FullCalendarLifecycleTest {
@@ -20,6 +22,7 @@ public class FullCalendarLifecycleTest {
     Dom.reset();
     Bootstrap5TestRuntime.initialise();
     Dom.container().setAttribute("id", "calendar-lifecycle");
+    Dom.container().setAttribute("style", "width: 960px; height: 720px; overflow: hidden");
     RootPanel host = RootPanel.get("calendar-lifecycle");
     FullCalendar calendar = new FullCalendar();
     calendar.setInitialDate("2026-10-12");
