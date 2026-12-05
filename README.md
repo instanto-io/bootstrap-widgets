@@ -20,31 +20,19 @@ concepts may need deliberate changes.
 
 ## Bootstrap 5 API continuity
 
-The Bootstrap 5 track is designed to preserve the GwtBootstrap3 programming
-model as much as possible. Where a Bootstrap 3 widget had a familiar Java API,
-composition pattern, or lifecycle, the Bootstrap 5 port tries to keep the same
-shape and usage patterns rather than reinventing the library from scratch. This
-keeps migration work smaller for existing GWT applications and makes the
-bootstrap3-to-bootstrap5 transition more predictable.
+The Bootstrap 5 track preserves the GwtBootstrap3 programming model where the
+underlying framework allows it: familiar widget APIs, composition patterns and
+lifecycle. Known differences:
 
-That said, Bootstrap 5 is not a literal clone of the Bootstrap 3 API. Some
-differences are unavoidable because the underlying HTML, CSS classes,
-JavaScript plugin model, and interaction semantics changed in Bootstrap 5. In
-particular:
-
-- markup and class names follow Bootstrap 5 conventions rather than Bootstrap 3
-  ones
-- some widgets are reworked to align with Bootstrap 5's native APIs and DOM
-  structure
+- markup and class names follow Bootstrap 5 conventions
+- some widgets follow Bootstrap 5's native APIs and DOM structure
 - plugin-based extras that relied on jQuery or legacy Bootstrap 3 behavior are
-  either rewritten, wrapped differently, or intentionally scoped to the parts
-  that still map cleanly
-- newer Bootstrap 5 features and naming conventions may appear, even when the
-  older widget patterns are retained
+  rewritten, wrapped, or scoped to what maps cleanly
+- newer Bootstrap 5 features and naming conventions appear alongside retained
+  widget patterns
 
-In other words, the goal is compatibility of intent and developer workflow, not
-a byte-for-byte API transplant. Where behavior or markup diverges, the project
-documentation and showcase examples call that out explicitly.
+Where behavior or markup diverges, the documentation and showcase examples call
+it out.
 
 ## Explore the showcases
 
@@ -133,13 +121,11 @@ UiBinder and browser resources. The compatibility layer covers the APIs these
 widgets use; the [compatibility library](https://github.com/instanto-io/teavm-compat)
 documents its supported surface separately.
 
-## Added work beyond the original GwtBootstrap3 portfolio
+## Additions to the GwtBootstrap3 portfolio
 
-This fork goes beyond the original GwtBootstrap3 widget catalogue with the
-Bootstrap 5-native widget set, TeaVM compatibility layers and showcase work,
-plus new extras such as FullCalendar and the bundled asset inventory used by the
-modern browser builds. Those additions are part of this project’s independent
-distribution rather than a direct re-export of the upstream portfolio.
+This project adds the Bootstrap 5-native widget set, TeaVM compatibility layers
+and showcase work, plus extras such as FullCalendar and the bundled asset
+inventory used by the modern browser builds.
 
 ## FullCalendar
 
@@ -192,7 +178,7 @@ use [jQuery](https://github.com/jquery/jquery).
 [GWT](https://github.com/gwtproject/gwt) provides the original Java browser APIs,
 and [TeaVM](https://github.com/konsoletyper/teavm), by Alexey Andreev and its
 contributors, makes the TeaVM builds possible. Instanto maintains the adaptations,
-compatibility integration and build tooling. This is an independent distribution.
+compatibility integration and build tooling.
 
 See [NOTICE](NOTICE) for source attribution and modifications, [LICENSE](LICENSE)
 for the Java licence, and the [asset inventory](THIRD-PARTY-ASSETS.md) for bundled
